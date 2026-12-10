@@ -135,14 +135,6 @@ Channel mix differs by segment (e.g. Lost gets email only; Champions get email, 
 
 ---
 
-## What I would do next
-
-- Run a real A/B test and replace the assumed success rate with a measured one.
-- Rank individual customers by expected profit instead of allocating by segment.
-- Repeat the RFM step in SQL.
-
----
-
 ## How to run
 
 1. Download `online_retail_II.csv`.
